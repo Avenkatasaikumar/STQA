@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STQA - Selenium Test Report</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            padding: 30px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 6px #0001;
+        }
+
+        .card h2 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .passed {
+            color: #16a34a;
+        }
+
+        .failed {
+            color: #dc2626;
+        }
+
+        .skipped {
+            color: #d97706;
+        }
+
+        .section {
+            background: white;
+            padding: 22px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #e2e8f0;
+        }
+
+        .status {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #666;
+        }
+
+        @media (max-width: 650px) {
+            .summary {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            body {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>STQA - Selenium Test Report</h1>
+        <p>Software Testing and Quality Assurance</p>
+        <p>Framework: Selenium WebDriver + TestNG</p>
+    </header>
+
+    <div class="summary">
+
+        <div class="card">
+            <h2>1</h2>
+            <p>Total Tests</p>
+        </div>
+
+        <div class="card">
+            <h2 class="passed">1</h2>
+            <p>Passed</p>
+        </div>
+
+        <div class="card">
+            <h2 class="failed">0</h2>
+            <p>Failed</p>
+        </div>
+
+        <div class="card">
+            <h2 class="skipped">0</h2>
+            <p>Skipped</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Test Execution Details</h2>
+
+        <table>
+            <tr>
+                <th>Test Case</th>
+                <th>Description</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>TC001</td>
+                <td>Verify Login Page Title</td>
+                <td class="status">PASSED</td>
+            </tr>
+
+            <tr>
+                <td>TC002</td>
+                <td>Verify Username Field</td>
+                <td class="status">PASSED</td>
+            </tr>
+
+            <tr>
+                <td>TC003</td>
+                <td>Verify Password Field</td>
+                <td class="status">PASSED</td>
+            </tr>
+
+            <tr>
+                <td>TC004</td>
+                <td>Verify Login Button</td>
+                <td class="status">PASSED</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Test Environment</h2>
+        <p><strong>Browser:</strong> Google Chrome</p>
+        <p><strong>Automation Tool:</strong> Selenium WebDriver</p>
+        <p><strong>Testing Framework:</strong> TestNG</p>
+        <p><strong>Build Tool:</strong> Maven</p>
+        <p><strong>Programming Language:</strong> Java</p>
+    </div>
+
+    <footer>
+        <p>STQA Automation Testing Project | Test Report</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
