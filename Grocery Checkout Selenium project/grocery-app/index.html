@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart - Grocery Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>FreshMart Grocery Store</h1>
+    <p>Your daily groceries, delivered fresh!</p>
+</header>
+
+<nav>
+    <a href="#products">Products</a>
+    <a href="#cart">Shopping Cart</a>
+    <a href="#checkout">Checkout</a>
+    <a href="#test-dashboard">Test Dashboard</a>
+</nav>
+
+<main>
+    <section id="products">
+        <h2>Available Grocery Products</h2>
+
+        <div class="product-container">
+
+            <div class="product" data-product="X">
+                <h3>Rice</h3>
+                <p>Product ID: X</p>
+                <p>Price: ₹60</p>
+                <button onclick="addToCart('X')">Add to Cart</button>
+            </div>
+
+            <div class="product" data-product="Y">
+                <h3>Milk</h3>
+                <p>Product ID: Y</p>
+                <p>Price: ₹30</p>
+                <button onclick="addToCart('Y')">Add to Cart</button>
+            </div>
+
+            <div class="product" data-product="Z">
+                <h3>Bread</h3>
+                <p>Product ID: Z</p>
+                <p>Price: ₹40</p>
+                <button onclick="addToCart('Z')">Add to Cart</button>
+            </div>
+
+            <div class="product" data-product="A">
+                <h3>Eggs</h3>
+                <p>Product ID: A</p>
+                <p>Price: ₹70</p>
+                <button onclick="addToCart('A')">Add to Cart</button>
+            </div>
+
+            <div class="product" data-product="B">
+                <h3>Apples</h3>
+                <p>Product ID: B</p>
+                <p>Price: ₹100</p>
+                <button onclick="addToCart('B')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="cart">
+        <h2>Shopping Cart</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                <tr>
+                    <td colspan="5">Your cart is empty</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 id="total">Total: ₹0</h3>
+    </section>
+
+    <section id="checkout">
+        <h2>Customer Checkout</h2>
+
+        <form id="checkout-form">
+            <label for="customer-name">Customer Name</label>
+            <input type="text" id="customer-name" required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone" required>
+
+            <label for="customer-address">Delivery Address</label>
+            <textarea id="customer-address" required></textarea>
+
+            <label for="payment-method">Payment Method</label>
+            <select id="payment-method" required>
+                <option value="">Select Payment Method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="UPI">UPI</option>
+                <option value="Card">Card</option>
+            </select>
+
+            <button type="submit" id="place-order">Place Order</button>
+        </form>
+
+        <div id="order-confirmation" role="status"></div>
+    </section>
+</main>
+
+
+    <section id="test-dashboard">
+        <div class="dashboard-heading">
+            <div>
+                <h2>Test Execution Dashboard</h2>
+                <p>FreshMart Selenium Automation Test Report</p>
+            </div>
+            <div class="report-actions no-print">
+                <button type="button" onclick="window.print()">Print Report / Save as PDF</button>
+            </div>
+        </div>
+
+        <div class="dashboard-summary">
+            <div class="summary-card">
+                <h3 id="total-tests">17</h3>
+                <p>Total Test Cases</p>
+            </div>
+            <div class="summary-card passed-card">
+                <h3 id="passed-tests">0</h3>
+                <p>Passed</p>
+            </div>
+            <div class="summary-card failed-card">
+                <h3 id="failed-tests">0</h3>
+                <p>Failed</p>
+            </div>
+            <div class="summary-card pending-card">
+                <h3 id="pending-tests">17</h3>
+                <p>Not Attempted</p>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-heading">
+                <strong>Execution Progress</strong>
+                <strong id="execution-percentage">0%</strong>
+            </div>
+            <div class="progress-track">
+                <div id="execution-progress" class="progress-fill"></div>
+            </div>
+            <p id="last-execution">Waiting for test execution...</p>
+        </div>
+
+        <div class="dashboard-filters no-print">
+            <input type="search" id="test-search"
+                   placeholder="Search test cases...">
+
+            <select id="status-filter">
+                <option value="All">All Statuses</option>
+                <option value="Passed">Passed</option>
+                <option value="Failed">Failed</option>
+                <option value="Not Attempted">Not Attempted</option>
+            </select>
+        </div>
+
+        <div class="table-responsive">
+            <table class="test-results-table">
+                <thead>
+                    <tr>
+                        <th>Test ID</th>
+                        <th>Test Case Description</th>
+                        <th>Execution Status</th>
+                    </tr>
+                </thead>
+                <tbody id="test-results-body"></tbody>
+            </table>
+        </div>
+
+        <p class="dashboard-note">
+            Results are updated automatically after a Maven TestNG execution.
+        </p>
+    </section>
+
+<footer>
+    <p>FreshMart Grocery Store - Selenium Testing Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
